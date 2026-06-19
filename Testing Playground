@@ -1,0 +1,14 @@
+### 2. Testing Playground
+```markdown
+# Testing Playground 🧪
+
+## About
+Repository used for test cases and experiments.
+
+## Structure
+- `/tests` - test files
+- `/data` - test data
+
+## Run Tests
+```bash
+pytest
